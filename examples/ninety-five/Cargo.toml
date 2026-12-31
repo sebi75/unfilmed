@@ -1,0 +1,11 @@
+[package]
+name = "ninety-five"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+halation.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+wgpu.workspace = true

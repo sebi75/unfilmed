@@ -1,0 +1,29 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-latest, macos-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test --release --workspace --locked
+  # Draw real frames on Linux with a software Vulkan driver.
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+      - run: sudo apt-get update && sudo apt-get install -y mesa-vulkan-drivers ffmpeg
+      - run: cargo run --release --locked -p starter -- --width 320 --samples 2 --select 0,60,143 --out out/starter.png
+      - run: cargo run --release --locked -p ninety-five -- --width 320 --samples 1 --select 1590 --out out/ninety-five.png
+      - run: cargo run --release --locked -p seabed -- --width 320 --samples 1 --select 100,900 --out out/seabed.png
+      - uses: actions/upload-artifact@v4
+        with: { name: frames, path: out }

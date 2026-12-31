@@ -1,0 +1,29 @@
+[package]
+name = "halation"
+version = "0.1.0"
+edition = "2024"
+description = "Films written in Rust and WGSL: an offline renderer with a real lens and shutter, and the agent skills to direct it."
+license = "MIT"
+repository = "https://github.com/sebi75/halation"
+keywords = ["wgpu", "procedural", "offline-renderer", "film", "animation"]
+categories = ["graphics", "rendering"]
+exclude = ["examples/*/media", "media"]
+
+[workspace]
+members = ["examples/*"]
+
+[workspace.dependencies]
+halation = { path = "." }
+wgpu = { version = "30.0.2", default-features = false, features = ["std", "metal", "vulkan", "dx12", "wgsl"] }
+glam = { version = "0.30.10", features = ["bytemuck"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+
+[dependencies]
+wgpu.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4

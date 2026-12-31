@@ -2,7 +2,7 @@
 
 **Films written in code.** Describe a shot to your coding agent. It writes Rust and WGSL, renders real frames, looks at them, and fixes what looks wrong.
 
-[![A tiled spaceship climbing away from the Earth, lit by its own engines](media/ninety-five.jpg)](examples/ninety-five)
+[![A tiled spaceship lifts off at night, sheds thirty years of dust and climbs into orbit](media/launch.webp)](examples/ninety-five)
 
 There is no footage here. No AI-generated images or video, no 3D models, no textures, no fonts. Every tile, cloud and spark is geometry and maths in this repository, and you can render it yourself.
 

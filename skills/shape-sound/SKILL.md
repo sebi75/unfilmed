@@ -5,7 +5,7 @@ description: Plan and mix voice, music and effects for a rendered film and join 
 
 # Shape the sound
 
-Halation renders picture. Make one WAV for the whole film with any tool, then pass it with `--audio mix.wav`. A partial render takes the matching part of the sound.
+Unfilmed renders picture. Make one WAV for the whole film with any tool, then pass it with `--audio mix.wav`. A partial render takes the matching part of the sound.
 
 ## Plan
 

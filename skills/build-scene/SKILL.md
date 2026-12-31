@@ -1,6 +1,6 @@
 ---
 name: build-scene
-description: Write the geometry, simulation, motion and WGSL for a Halation scene. Use when creating or changing anything that appears on screen.
+description: Write the geometry, simulation, motion and WGSL for an Unfilmed scene. Use when creating or changing anything that appears on screen.
 ---
 
 # Build a scene

@@ -5,5 +5,5 @@ edition = "2024"
 publish = false
 
 [dependencies]
-halation.workspace = true
+unfilmed.workspace = true
 glam.workspace = true

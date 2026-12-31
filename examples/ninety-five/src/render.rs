@@ -1,7 +1,7 @@
 //! This film outgrew the shared renderer: two shadow-casting lights, a depth pass the air can read,
 //! cockpit glass and rigid moving parts. It is a copy of `src/render.rs` with those passes added.
 use crate::{bake, film, mesh::{Mesh, Vertex}};
-use halation::{Options, Result, lens, math};
+use unfilmed::{Options, Result, lens, math};
 use bytemuck::{Pod, Zeroable};
 use glam::{Mat4, Vec2};
 use std::{io::Write, sync::mpsc, time::Duration};

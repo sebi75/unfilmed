@@ -1,4 +1,4 @@
-//! Halation renders films written in code.
+//! Unfilmed renders films written in code.
 //!
 //! A film is a list of [`Scene`]s. A scene supplies geometry, a camera and one WGSL file.
 //! [`film`] turns them into a command that writes stills, contact sheets, MP4s or raw frames.

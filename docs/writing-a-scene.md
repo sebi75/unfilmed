@@ -83,4 +83,4 @@ By default each scene starts at `t = 0`. If your scenes share one timeline, retu
 
 ## When the core isn't enough
 
-Copy `src/render.rs` into your film, change the passes, and hand it to `halation::run`. [Ninety-Five Percent](../examples/ninety-five) does this for two lights, glass, smoke that fills the space in front of things, and rigid moving parts. You keep the command line, the lens and the encoder.
+Copy `src/render.rs` into your film, change the passes, and hand it to `unfilmed::run`. [Ninety-Five Percent](../examples/ninety-five) does this for two lights, glass, smoke that fills the space in front of things, and rigid moving parts. You keep the command line, the lens and the encoder.

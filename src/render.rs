@@ -372,7 +372,7 @@ impl Renderer {
         };
         let heights = scene.heights();
         let (device, queue) = adapter.request_device(&wgpu::DeviceDescriptor {
-            label: Some("halation"), required_limits: limits,
+            label: Some("unfilmed"), required_limits: limits,
             required_features: if heights.is_some() { wgpu::Features::FLOAT32_FILTERABLE } else { wgpu::Features::empty() },
             ..Default::default()
         }).await?;

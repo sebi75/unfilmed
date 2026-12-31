@@ -200,15 +200,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "halation"
-version = "0.1.0"
-dependencies = [
- "bytemuck",
- "glam",
- "wgpu",
-]
-
-[[package]]
 name = "half"
 version = "2.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -349,7 +340,7 @@ version = "0.1.0"
 dependencies = [
  "bytemuck",
  "glam",
- "halation",
+ "unfilmed",
  "wgpu",
 ]
 
@@ -460,7 +451,7 @@ name = "one-line"
 version = "0.1.0"
 dependencies = [
  "glam",
- "halation",
+ "unfilmed",
 ]
 
 [[package]]
@@ -609,7 +600,7 @@ version = "0.1.0"
 dependencies = [
  "bytemuck",
  "glam",
- "halation",
+ "unfilmed",
 ]
 
 [[package]]
@@ -638,7 +629,7 @@ name = "starter"
 version = "0.1.0"
 dependencies = [
  "glam",
- "halation",
+ "unfilmed",
 ]
 
 [[package]]
@@ -697,6 +688,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a24fcb985fb3225094813ef0a31bf46ac93c9cae3c875f0930cf111b55c347ec"
 dependencies = [
  "pin-project-lite",
+]
+
+[[package]]
+name = "unfilmed"
+version = "0.1.0"
+dependencies = [
+ "bytemuck",
+ "glam",
+ "wgpu",
 ]
 
 [[package]]

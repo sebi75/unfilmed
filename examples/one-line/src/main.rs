@@ -7,7 +7,7 @@ mod sand;
 mod studio;
 mod yacht;
 
-use halation::{Scene, Shot, film, mesh};
+use unfilmed::{Scene, Shot, film, mesh};
 
 /// Each scene is a module with `build`, `animate` and `camera`, and a WGSL file. Clocks are local.
 macro_rules! scene {

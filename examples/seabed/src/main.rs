@@ -5,7 +5,7 @@ mod star;
 mod strata;
 mod terrain;
 
-use halation::{Heights, Scene, Shot, curve, film, math, mesh, smooth};
+use unfilmed::{Heights, Scene, Shot, curve, film, math, mesh, smooth};
 
 /// First frame of each scene, and the end. Every scene reads the film's global clock.
 const CUTS: [u32; 4] = [0, 216, 1104, 1800];

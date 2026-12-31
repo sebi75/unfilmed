@@ -1,13 +1,13 @@
-# Halation
+# Unfilmed
 
-**Films written in code.** Describe a shot to your coding agent. It writes Rust and WGSL, renders real frames, looks at them, and fixes what looks wrong.
+**Films made entirely of code.** Describe a shot to your coding agent. It writes Rust and WGSL, renders real frames, looks at them, and fixes what looks wrong.
 
 [![A tiled spaceship lifts off at night, sheds thirty years of dust and climbs into orbit](media/launch.webp)](examples/ninety-five)
 
-There is no footage here. No AI-generated images or video, no 3D models, no textures, no fonts. Every tile, cloud and spark is geometry and maths in this repository, and you can render it yourself.
+Nothing here was ever filmed. No AI-generated images or video, no 3D models, no textures, no fonts. Every tile, cloud and spark is geometry and maths in this repository, and you can render it yourself.
 
 ```sh
-git clone https://github.com/sebi75/halation && cd halation
+git clone https://github.com/sebi75/unfilmed && cd unfilmed
 cargo run --release -p starter -- --out out/starter.mp4
 ```
 
@@ -45,7 +45,7 @@ These films were written by AI coding agents and directed by a person. Their voi
 
 ## How it works
 
-Most real-time renderers draw one sharp instant and fake the rest. Halation draws the whole scene 16 to 48 times for each frame. Each time is a different moment while the shutter is open, seen from a different point on the lens. Averaged together, they give motion blur, focus and smooth edges that agree with each other, because they come from the same light.
+Most real-time renderers draw one sharp instant and fake the rest. Unfilmed draws the whole scene 16 to 48 times for each frame. Each time is a different moment while the shutter is open, seen from a different point on the lens. Averaged together, they give motion blur, focus and smooth edges that agree with each other, because they come from the same light.
 
 Then comes the film: bloom, highlight rolloff, grain, and halation, the warm glow that bright light leaves on real film stock.
 
@@ -77,7 +77,7 @@ uv run tools/check.py out/seabed.mp4
 
 ## Where it runs
 
-Made and tested on Apple silicon with Metal. Vulkan and DirectX 12 are enabled through wgpu. Every change is compiled on macOS, Windows and Linux, and test frames are drawn on Linux with a software driver. If you try it on a real Windows or Linux GPU, please [tell us how it went](https://github.com/sebi75/halation/issues).
+Made and tested on Apple silicon with Metal. Vulkan and DirectX 12 are enabled through wgpu. Every change is compiled on macOS, Windows and Linux, and test frames are drawn on Linux with a software driver. If you try it on a real Windows or Linux GPU, please [tell us how it went](https://github.com/sebi75/unfilmed/issues).
 
 ## What it isn't
 

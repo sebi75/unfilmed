@@ -1,7 +1,7 @@
 //! Starter: a gyroscope spins up in a shaft of light. 6 seconds.
 //! Copy this folder to begin a film. The geometry and camera are here, the light is in gyro.wgsl.
 use glam::{Affine3A, Quat, Vec3, vec2, vec3};
-use halation::{Scene, Shot, curve, film, math::Rng, mesh::Mesh, path, smooth};
+use unfilmed::{Scene, Shot, curve, film, math::Rng, mesh::Mesh, path, smooth};
 use std::f32::consts::TAU;
 
 // Materials. gyro.wgsl reads the same numbers.

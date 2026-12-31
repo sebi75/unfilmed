@@ -24,7 +24,7 @@ Most frames that look cheap have a lighting problem, not a detail problem.
 
 ## Lens and shutter
 
-- Halation takes many full pictures per frame, each at its own moment and its own point on the lens. Blur and focus are real, so don't fake them in the shader.
+- Unfilmed takes many full pictures per frame, each at its own moment and its own point on the lens. Blur and focus are real, so don't fake them in the shader.
 - `aperture` is a radius in metres. On macro shots 1 to 12 mm is a lot. Ease it toward zero for wide views.
 - Put focus on the exact feature you want read, then check it at full size.
 - Bright small sources need values of 4 or more to bloom. White at 1.0 stays paper.

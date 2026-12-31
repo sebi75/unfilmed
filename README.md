@@ -90,9 +90,9 @@ It is not real time, not an editor, and not a replacement for a camera. People a
 We didn't invent the methods here. We put them together, made films with them, and wrote down what worked.
 
 - **[Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation)** by [Konstantin Paulus](https://github.com/k9p5) and Diffusion Studio is where this began. Our first film was shot inside Ravine's world, with its cliffs, plants and water. The renderer grew out of that work and still uses parts of its maths, mesh and shader code, under the MIT licence. Go and fly through it.
-- **Averaging many renders for blur and focus** is the accumulation buffer, described by Paul Haeberli and Kurt Akeley in 1990.
-- **Mountains shaped by rivers** in Seabed follow published stream-power erosion methods, including the implicit solver by Jean Braun and Sean Willett (2013).
-- **The atmosphere** uses Christian Schüler's approximation for light at grazing angles.
+- **Averaging many renders for blur and focus** is the [accumulation buffer](https://dl.acm.org/doi/10.1145/97879.97913), described by Paul Haeberli and Kurt Akeley in 1990.
+- **Mountains shaped by rivers** in Seabed follow published stream-power erosion methods, including the [implicit solver](https://doi.org/10.1016/j.geomorph.2012.10.008) by Jean Braun and Sean Willett (2013).
+- **The atmosphere** uses Christian Schüler's [approximation for light at grazing angles](http://www.gameenginegems.net/gemsdb/article.php?id=1133), from *GPU Pro 3* (2012).
 - **[wgpu](https://wgpu.rs)** makes it possible to write this once for Metal, Vulkan and DirectX.
 
 If we missed someone, please open an issue.

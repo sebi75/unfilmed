@@ -43,6 +43,6 @@ Notes from making more than ten short films this way. Each row is something that
 
 ## Time
 
-A preview sheet takes seconds on an M3 Pro. Heavy ray marching at 2560 × 1280 with 24 samples can take several seconds a frame.
+On an M3 Pro a preview sheet takes seconds, and the starter (144 frames at 1280 × 640 with 24 samples) takes about 40 seconds. Heavy ray marching at 2560 × 1280 with 24 samples can take several seconds a frame.
 
 Rendering was rarely the slow part. New scene code and polishing shots nobody had chosen cost far more. Show a rough cut early.

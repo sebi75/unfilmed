@@ -1,9 +1,10 @@
 # Third-party notices
 
 Parts of `src/math.rs`, `src/mesh.rs` and `src/common.wgsl` are adapted from
-[Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) by Diffusion Studio
+[Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) by Konstantin Paulus, Diffusion Studio
 (commit `0aa45e9ddb3008472da2518be7f75d680aa9022c`): the random stream, value noise, packed
 vertex layout, shader hash and projection helpers. No scenes, models or images are included.
+The renderer as a whole grew out of making a film with Ravine.
 
 ```
 MIT License

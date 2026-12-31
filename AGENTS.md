@@ -2,6 +2,8 @@
 
 Films written in Rust and WGSL. When someone asks for a film, take it to a finished MP4 they can watch. A script or a plan is enough only if that is what they asked for.
 
+Unfilmed builds on [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) by Konstantin Paulus. Keep the credits in README.md and the notices in THIRD-PARTY-NOTICES.md.
+
 ## Commands
 
 ```sh

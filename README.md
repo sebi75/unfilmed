@@ -13,6 +13,8 @@ cargo run --release -p starter -- --out out/starter.mp4
 
 You need [Rust](https://rustup.rs) and [FFmpeg](https://ffmpeg.org).
 
+**This started with [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) by [Konstantin Paulus](https://github.com/k9p5)** of [Diffusion Studio](https://www.diffusion.studio), a rainforest and waterfall made entirely in Rust and WebGPU. It showed us how far code alone can go. Unfilmed puts that approach into a framework for making films with agents. [Full credits](#credits)
+
 ## Make a film with an agent
 
 Open the folder in Claude Code, Codex or any agent that reads `AGENTS.md`, and ask:
@@ -45,7 +47,7 @@ These films were written by AI coding agents and directed by a person. Their voi
 
 ## How it works
 
-Most real-time renderers draw one sharp instant and fake the rest. Unfilmed draws the whole scene 16 to 48 times for each frame. Each time is a different moment while the shutter is open, seen from a different point on the lens. Averaged together, they give motion blur, focus and smooth edges that agree with each other, because they come from the same light.
+Most real-time renderers draw one sharp instant and fake the rest. Unfilmed draws the whole scene 16 to 48 times for each frame. Each time is a different moment while the shutter is open, seen from a different point on the lens. Averaged together, they give motion blur, focus and smooth edges that agree with each other, because they come from the same light. The technique is decades old. Rendering offline gives us time to use it.
 
 Then comes the film: bloom, highlight rolloff, grain, and halation, the warm glow that bright light leaves on real film stock.
 
@@ -83,10 +85,22 @@ Made and tested on Apple silicon with Metal. Vulkan and DirectX 12 are enabled t
 
 It is not real time, not an editor, and not a replacement for a camera. People and hands look artificial. Machines, landscapes, light and water look good.
 
+## Credits
+
+We didn't invent the methods here. We put them together, made films with them, and wrote down what worked.
+
+- **[Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation)** by [Konstantin Paulus](https://github.com/k9p5) and Diffusion Studio is where this began. Our first film was shot inside Ravine's world, with its cliffs, plants and water. The renderer grew out of that work and still uses parts of its maths, mesh and shader code, under the MIT licence. Go and fly through it.
+- **Averaging many renders for blur and focus** is the accumulation buffer, described by Paul Haeberli and Kurt Akeley in 1990.
+- **Mountains shaped by rivers** in Seabed follow published stream-power erosion methods, including the implicit solver by Jean Braun and Sean Willett (2013).
+- **The atmosphere** uses Christian Schüler's approximation for light at grazing angles.
+- **[wgpu](https://wgpu.rs)** makes it possible to write this once for Metal, Vulkan and DirectX.
+
+If we missed someone, please open an issue.
+
 ## Contributing
 
 Films and field notes are as welcome as code. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
-[MIT](LICENSE). Some maths and mesh code began in [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) by Diffusion Studio, which is worth a look. See [third-party notices](THIRD-PARTY-NOTICES.md).
+[MIT](LICENSE). Code adapted from others keeps its own notice in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
